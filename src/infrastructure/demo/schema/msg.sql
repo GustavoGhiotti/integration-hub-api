@@ -1,0 +1,8 @@
+-- PROJETO — reescrever por projeto
+-- Schema msg (usado a partir de DB_CHATBOT): carteiras/cedentes.
+CREATE TABLE IF NOT EXISTS TB_CARTEIRA (
+    ID INTEGER PRIMARY KEY AUTOINCREMENT,
+    ID_CEDENTE INTEGER NOT NULL,
+    NM_CEDENTE TEXT NOT NULL,
+    NM_CEDENTE_FORMATADO TEXT NOT NULL
+);

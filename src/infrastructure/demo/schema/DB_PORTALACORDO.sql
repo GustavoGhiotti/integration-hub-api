@@ -1,0 +1,14 @@
+-- PROJETO — reescrever por projeto
+-- DB_PORTALACORDO: chat do portal de acordo (/api/acionamento/{conversas,mensagens,atendentes}).
+CREATE TABLE IF NOT EXISTS TB_CHAT_MENSAGENS (
+    ID INTEGER PRIMARY KEY AUTOINCREMENT,
+    ID_MENSAGEM TEXT,
+    CONVERSATION_SID TEXT NOT NULL,
+    FILA TEXT,
+    IDENTIFY TEXT,
+    DIRECAO TEXT,
+    CLIENTE INTEGER,
+    MENSAGEM TEXT,
+    MIDIA TEXT,
+    DT_CRIACAO TEXT NOT NULL
+);
